@@ -388,3 +388,14 @@ discuss the idea.
 
 **If you find this project useful, consider starring the repository,
 opening an issue, or contributing a project of your own.**
+
+
+## Screenshots
+
+### Ollama Python Code Generator
+
+Here is a preview of the Streamlit application running locally with Ollama and Llama 3.1.
+
+![Ollama Streamlit UI](assets/screenshots/ollama-streamlit-ui.png)
+
+
