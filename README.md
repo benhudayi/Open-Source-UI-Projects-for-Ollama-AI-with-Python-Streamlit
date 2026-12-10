@@ -371,10 +371,7 @@ discuss the idea.
 
 ## License
 
-Choose and add an open-source license before accepting external
-contributions. The license determines how others may use, modify, and
-redistribute the project. Do not assume that a public GitHub repository
-is automatically open source.
+
 
 ## Useful links
 
