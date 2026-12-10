@@ -1,6 +1,6 @@
 <img width="820" height="492" alt="wwwwwEkran görüntüsü 2026-12-10 123425" src="https://github.com/user-attachments/assets/52eff404-3b78-488a-ad69-fc36398235f2" />
 
-# Open Source UI Projects for Ollama AI with Python Streamlit
+# Open Source UI Project for Ollama AI with Python Streamlit
 
 A community-driven collection of Python Streamlit interfaces powered by
 [Ollama](https://ollama.com/). Explore local AI, practice Python, build
